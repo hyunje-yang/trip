@@ -26,6 +26,12 @@ td.n{text-align:right;white-space:nowrap}
 tr.tot td{font-weight:700;border-bottom:0}
 .tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;font-weight:700}
 .ok{background:#1e844922;color:var(--ok)}.todo{background:#b9770e22;color:var(--warn)}.no{background:#c0392b22;color:var(--red)}
+.tag.me{background:var(--teal);color:#fff}
+table.tt td.tm{font-size:13.5px;width:5.6em}
+table.tt div.wh{font-size:13.5px;margin-top:3px;color:var(--teal)}
+table.tt tr.me td{background:var(--chip)}
+table.tt tr.dim td{color:var(--sub)}
+section.day h2{font-size:17px}
 .poster{border-left:4px solid var(--teal);padding:6px 10px;margin:8px 0;background:var(--chip);border-radius:0 10px 10px 0}
 .small{font-size:13px;color:var(--sub)}
 .box{border:1px dashed var(--line);border-radius:10px;padding:10px 12px;margin-top:10px}
@@ -61,54 +67,117 @@ nav .wrap{padding-right:58px}
 <body>
 <header>
 <h1>AGU26 출장 · San Francisco</h1>
-<p class="lead">2026.12.06 (일) – 12.11 (금) · 포스터 발표 2개 · Moscone Center</p>
+<p class="lead">2026.12.06 (일) – 12.11 (금) · 포스터 발표 2개 · Moscone Center, 747 Howard St</p>
 </header>
 <nav><div class="wrap">
-<a href="#sched">일정</a><a href="#day1">첫날</a><a href="#poster">발표</a><a href="#stay">호텔</a><a href="#flight">비행기</a><a href="#money">예산</a><a href="#todo">할 일</a>
+<a href="#sched">5일</a><a href="#d7">월</a><a href="#d8">화</a><a href="#d9">수</a><a href="#d10">목</a><a href="#d11">금</a><a href="#poster">발표</a><a href="#stay">호텔</a><a href="#flight">비행기</a><a href="#money">예산</a><a href="#todo">할 일</a>
 </div></nav>
 <main>
 
 <section class="dday" id="dday"><span id="ddTxt">출발까지 <b>–</b></span></section>
 
-<section id="sched"><h2>하루씩 일정</h2>
+<section id="sched"><h2>한눈에 보는 5일</h2>
 <div class="tw"><table>
-<tr><th>날짜</th><th>할 일</th></tr>
-<tr><td>일 12/6</td><td>UA 1668 AUS 08:45 → SFO 10:50. 호텔에 짐 맡기기 → <b>테니스채 픽업</b> → <b>금문교</b> → 체크인 (<a href="#day1">첫날 계획</a>)</td></tr>
-<tr><td><b>월 12/7</b></td><td>🎾 친구와 테니스 <span class="tag todo">시간·장소 미정</span><br>🍽️ 점심 약속 <span class="tag todo">시간·장소 미정</span><br><b>포스터 ① 14:15–17:45</b> · H13J · Halls ABC</td></tr>
-<tr><td>화 12/8</td><td>세션 듣기 · 사람 만나기</td></tr>
-<tr><td><b>수 12/9</b></td><td><b>포스터 ② 08:30–12:00</b> · B31L · Halls ABC</td></tr>
-<tr><td>목 12/10</td><td>세션 듣기 · internship 기회 물어보기 · <b>20:00 전 테니스채 반납</b></td></tr>
-<tr><td>금 12/11</td><td>10:00쯤 체크아웃 → UA 1116 SFO 12:21 → AUS 17:55</td></tr>
+<tr><th>날짜</th><th>꼭 지킬 것</th></tr>
+<tr><td>일 12/6</td><td>도착 · 테니스채 픽업 · 금문교 <span class="tag ok">끝</span></td></tr>
+<tr><td><b><a href="#d7">월 12/7</a></b></td><td>07:30 테니스 → 12:00 점심 → <b>포스터 ① 14:15–17:45 (보드 1529)</b> → 17:25 Enayet 발표</td></tr>
+<tr><td><b><a href="#d8">화 12/8</a></b></td><td>오전 Phong 포스터 → <b>14:15 Dan Lu 발표</b> → 오후 Phong 포스터 (보드 2721, 내가 공저자)</td></tr>
+<tr><td><b><a href="#d9">수 12/9</a></b></td><td><b>포스터 ② 08:30–12:00 (보드 1948)</b> → 16:45 Gori 발표</td></tr>
+<tr><td><b><a href="#d10">목 12/10</a></b></td><td>17:22 Taeho 발표 → <b>20:00 전 테니스채 반납</b></td></tr>
+<tr><td><b><a href="#d11">금 12/11</a></b></td><td>08:40 Ziyi 발표 → UA 1116 SFO 12:21 → AUS 17:55</td></tr>
 </table></div>
-<p class="small">학회 기간: 12/7–12/11 · 학회장: Moscone Center, 747 Howard St</p>
+<p class="small">시각은 모두 샌프란시스코 시각(PST). 발표 시각·방·보드 번호는 AGU26 공식 프로그램에서 2026-12-06에 받은 값이다. 방이 바뀔 수 있으니 당일 AGU 앱으로 한 번 더 확인.<br>
+표시: <span class="tag me">내 발표</span> <span class="tag ok">동료</span> 꼭 가기 · <span class="tag todo">만날 기회</span> · 흐린 줄은 선택</p>
 </section>
 
-<section id="day1"><h2>첫날 일 12/6: 테니스채 받고 → 금문교</h2>
-<div class="tw"><table>
-<tr><th>시각 (대략)</th><th>할 일</th></tr>
-<tr><td>10:50</td><td>SFO 도착 → BART 타고 Powell St 역 (약 30분)</td></tr>
-<tr><td>12:15</td><td>호텔에 <b>짐만 맡기기</b> (체크인은 15:00부터). 포스터 통·캐리어 들고 돌아다니지 않기</td></tr>
-<tr><td>12:30</td><td>Uber/Lyft → <b>Sports Basement Bryant St</b> (약 10–15분)</td></tr>
-<tr><td>12:45</td><td><b>테니스채 픽업</b></td></tr>
-<tr><td>13:15</td><td>점심: 16th St 타코집 (가게에서 걸어서 약 10–15분)</td></tr>
-<tr><td>14:15</td><td>Uber/Lyft → <b>Crissy Field East Beach</b> (약 20–25분)</td></tr>
-<tr><td>14:45</td><td>바닷가 길(Golden Gate Promenade) 따라 다리 쪽으로 걷기 · 약 2.9 km, 40–45분</td></tr>
-<tr><td>15:45</td><td>Welcome Center → <b>다리 위 걷기</b> (동쪽 보도)</td></tr>
-<tr><td><b>16:52</b></td><td><b>해 짐</b> (12/6 기준). 다리 위나 다리 앞 광장에서 보기</td></tr>
-<tr><td>17:15</td><td>Welcome Center에서 Uber/Lyft → 호텔 (약 20–25분) → 체크인</td></tr>
-<tr><td>18:30</td><td>저녁</td></tr>
+<section id="d7" class="day"><h2>월 12/7 · 테니스 → 점심 → 포스터 ①</h2>
+<div class="tw"><table class="tt">
+<tr><th>시각</th><th>무엇 · 어디</th></tr>
+<tr><td class="tm">07:30–10:30</td><td>🎾 <b>친구와 테니스</b> (3시간)<br><span class="small">07:30–09:00 내 예약 $7.50 (영수증 확인) + 09:00–10:30 친구 예약 (영수증은 못 봄)</span><div class="wh">📍 Joe DiMaggio Playground · <b>Court 3</b><br><a href="https://www.google.com/maps/search/?api=1&query=Joe+DiMaggio+Playground+tennis+San+Francisco">지도</a></div></td></tr>
+<tr><td class="tm">10:30–11:45</td><td>호텔로 돌아와 씻기 → <b>포스터 통 · 배지 메일 챙기기</b> → Moscone로 걷기 (약 15분)<div class="wh">📍 Tilden Hotel</div></td></tr>
+<tr class="dim"><td class="tm">10:32–10:43</td><td><span class="tag no">못 감</span> Sönke Dangendorf 구두발표 (GC12D-01) · 테니스와 겹침<div class="wh">📍 West 2005</div></td></tr>
+<tr><td class="tm"><b>12:00</b></td><td>🍽️ <b>점심 약속</b> · 학회장에서 만나서 출발 (식당 미정)<div class="wh">📍 Moscone Center</div></td></tr>
+<tr><td class="tm">점심 뒤<br>~14:15</td><td>배지 받기 → <b>포스터 붙이기 (보드 1529)</b><div class="wh">📍 South · Poster Hall (Hall ABC)</div></td></tr>
+<tr class="me"><td class="tm"><b>14:15–17:45</b></td><td><span class="tag me">내 발표</span> <b>포스터 ① H13J-1529</b><br>Geometry-Aware Neural Operators for Transferable Storm Surge Prediction<div class="wh">📍 South · Poster Hall (Hall ABC) · <b>보드 1529</b></div></td></tr>
+<tr><td class="tm">14:15–17:45</td><td><span class="tag todo">만날 기회</span> 같은 홀 <b>H13Q</b> 세션 (홍수 digital twin). 주관: Erfan Amini · Hugo Ulloa · Lei Zou · Reza Marsooli. Erfan Amini 포스터 <b>H13Q-1723</b><div class="wh">📍 South · Poster Hall (Hall ABC) · 보드 1723</div></td></tr>
+<tr><td class="tm"><b>17:25–17:35</b></td><td><span class="tag ok">동료</span> <b>MD Enayet Chowdhury 구두발표</b> NH14A-07 (내가 공저자)<br><span class="small">Spatiotemporal Analysis of Dominant Flood Driver Transitions…</span><br><span class="small">내 포스터 시간과 겹친다 → 17:20에 잠깐 다녀오기 (같은 South 건물)</span><div class="wh">📍 South <b>313-314</b></div></td></tr>
+<tr><td class="tm">17:45</td><td>포스터 떼기 → 저녁<div class="wh">📍 South · Poster Hall (Hall ABC)</div></td></tr>
 </table></div>
-<p class="small">시각은 거리·안내 페이지 시간을 이어 붙인 <b>추정</b>이다. 비행기가 늦으면 픽업만 하고 금문교는 다음 날로 미뤄도 된다 (가게는 일요일 19:00까지).</p>
+<p class="small">아침 일찍 학회장에 가지 않으므로 포스터는 점심 뒤에 붙인다.</p>
+</section>
 
-<div class="box" id="racket"><b>🎾 테니스채 대여 <span class="tag ok">주문 완료</span></b>
+<section id="d8" class="day"><h2>화 12/8 · 동료 발표의 날 (ORNL)</h2>
+<div class="tw"><table class="tt">
+<tr><th>시각</th><th>무엇 · 어디</th></tr>
+<tr><td class="tm">08:30–12:00</td><td><span class="tag ok">동료</span> <b>Phong Le 포스터</b> H21N-1632<br><span class="small">Exploring Controls on River Network Ecosystem Metabolism…</span><div class="wh">📍 South · Poster Hall (Hall ABC) · 보드 1632</div></td></tr>
+<tr><td class="tm">08:30–12:00</td><td><span class="tag ok">동료</span> Vinh Ngoc Tran 포스터 B21H-2284 (공저: Dan Lu · Phong Le · Taeho Kim)<div class="wh">📍 South · Poster Hall (Hall ABC) · 보드 2284</div></td></tr>
+<tr class="dim"><td class="tm">09:36–09:47</td><td>Haoyuan Yu 구두발표 H21A-07 (공저: Phong Le) · 선택<div class="wh">📍 West 3006</div></td></tr>
+<tr><td class="tm"><b>14:15–14:25</b></td><td><span class="tag ok">동료</span> <b>Dan Lu 구두발표</b> H23A-01<br><span class="small">Toward Physics-Informed Multimodal AI Foundation Models for Water Systems…</span><div class="wh">📍 West <b>3018</b></div></td></tr>
+<tr class="me"><td class="tm"><b>14:30–17:45</b></td><td><span class="tag ok">동료</span> <b>Phong Le 포스터 NH23C-2721</b> (내가 공저자 · storm surge)<br><span class="small">Learning Transferable Storm Surge Dynamics from Synthetic Hurricanes…</span><div class="wh">📍 South · Poster Hall (Hall ABC) · <b>보드 2721</b></div></td></tr>
+<tr><td class="tm">14:30–17:45</td><td><span class="tag todo">만날 기회</span> <b>바로 옆 보드</b>: 2719 Soheil Radfar (Princeton, Ning Lin 그룹) · 2725 Fuad Hasan (Rice, Avantika Gori 그룹). 이 세션(NH23C) 주관자에 Sönke Dangendorf<div class="wh">📍 South · Poster Hall (Hall ABC) · 보드 2719 · 2725</div></td></tr>
+<tr class="dim"><td class="tm">14:15–17:45</td><td>Dan Lu 공저 포스터 H23J-1587 · A23P-0291 / Reza Marsooli 포스터 OS23G-1379 · 선택<div class="wh">📍 South · Poster Hall (Hall ABC)</div></td></tr>
+<tr class="dim"><td class="tm">16:45–16:55</td><td>Ning Lin 구두발표 GC24B-03 · 프로그램에 <b>Online</b>(원격 발표)로 표시<div class="wh">📍 West 2002</div></td></tr>
+</table></div>
+<p class="small">화요일 오후 NH23C 포스터 구역이 이번 학회에서 사람 만나기 가장 좋은 자리다. 우리 팀 포스터 양옆이 Princeton · Rice 그룹이다.</p>
+</section>
+
+<section id="d9" class="day"><h2>수 12/9 · 포스터 ②</h2>
+<div class="tw"><table class="tt">
+<tr><th>시각</th><th>무엇 · 어디</th></tr>
+<tr><td class="tm">08:30 전</td><td><b>포스터 붙이기 (보드 1948)</b><div class="wh">📍 South · Poster Hall (Hall ABC)</div></td></tr>
+<tr class="me"><td class="tm"><b>08:30–12:00</b></td><td><span class="tag me">내 발표</span> <b>포스터 ② B31L-1948</b><br>HT-PTF: Landscape-Informed Operator Learning for Spatially Contiguous Mapping of Soil Water Retention Curves<div class="wh">📍 South · Poster Hall (Hall ABC) · <b>보드 1948</b></div></td></tr>
+<tr><td class="tm">08:30–12:00</td><td><span class="tag todo">만날 기회</span> 같은 홀: <b>Hiroyuki Murakami 포스터</b> NH31E-2304 (본인 발표) · Gori 그룹 포스터 NH31E-2310, H31V-1404<div class="wh">📍 South · Poster Hall (Hall ABC) · 보드 2304 · 2310 · 1404</div></td></tr>
+<tr class="dim"><td class="tm">14:15–17:45</td><td>Kumar Tripathy 포스터 H33K-1159 (공저: Dan Lu) · 선택<div class="wh">📍 South · Poster Hall (Hall ABC) · 보드 1159</div></td></tr>
+<tr class="dim"><td class="tm">14:25–14:35</td><td>Soheil Radfar 구두발표 OS33B-02 (공저: Ning Lin) · 선택<div class="wh">📍 West 2004</div></td></tr>
+<tr><td class="tm"><b>16:45–16:55</b></td><td><span class="tag todo">만날 기회</span> <b>Avantika Gori 구두발표</b> H34F-04<br><span class="small">Delineating tropical cyclone wind hazard with AI weather models</span><div class="wh">📍 West <b>3020</b></div></td></tr>
+</table></div>
+</section>
+
+<section id="d10" class="day"><h2>목 12/10 · 세션 → Taeho 발표 → 테니스채 반납</h2>
+<div class="tw"><table class="tt">
+<tr><th>시각</th><th>무엇 · 어디</th></tr>
+<tr><td class="tm">10:48–11:00</td><td><span class="tag todo">만날 기회</span> Hiroyuki Murakami 구두발표 A42G-02<div class="wh">📍 West 3002</div></td></tr>
+<tr class="dim"><td class="tm">10:30–12:00</td><td>열대저기압 위험 세션 NH42B (구두) · 선택<div class="wh">📍 South 213-214</div></td></tr>
+<tr class="dim"><td class="tm">16:50–17:00</td><td>Haoyuan Yu 구두발표 H44A-04 (공저: Phong Le) · 같은 방이라 미리 들어가 있기<div class="wh">📍 West 3016</div></td></tr>
+<tr><td class="tm"><b>17:22–17:32</b></td><td><span class="tag ok">동료</span> <b>Taeho Kim 구두발표</b> H44A-07 (공저: Phong Le)<br><span class="small">EcoLPT v1.0: Lagrangian Parcel Tracking tool for Ecohydrology</span><div class="wh">📍 West <b>3016</b></div></td></tr>
+<tr><td class="tm"><b>20:00 전</b></td><td>🎾 <b>테니스채 반납</b> (<a href="#racketSec">아래 상자</a>)<div class="wh">📍 Sports Basement · 1590 Bryant St</div></td></tr>
+</table></div>
+</section>
+
+<section id="d11" class="day"><h2>금 12/11 · Ziyi 발표 → 귀국</h2>
+<div class="tw"><table class="tt">
+<tr><th>시각</th><th>무엇 · 어디</th></tr>
+<tr><td class="tm">08:00 전</td><td><b>체크아웃하고 짐은 호텔에 맡기기</b> (체크아웃 마감 11:00) → Moscone West<div class="wh">📍 Tilden Hotel</div></td></tr>
+<tr class="dim"><td class="tm">08:30–08:45</td><td><span class="tag todo">만날 기회</span> Avantika Gori 구두발표 OS51A-01 · 옆방(2004)이라 Ziyi 발표와 겹침<div class="wh">📍 West 2004</div></td></tr>
+<tr><td class="tm"><b>08:40–08:50</b></td><td><span class="tag ok">동료</span> <b>Ziyi Li 구두발표</b> GC51C-02 (내가 공저자)<br><span class="small">Divergent Controls on Coastal Wetland Resistance and Recovery to Tropical Cyclones…</span><div class="wh">📍 West <b>2007</b></div></td></tr>
+<tr><td class="tm">09:00</td><td>Moscone 출발 → 호텔에서 짐 찾기 → BART로 SFO</td></tr>
+<tr class="dim"><td class="tm">09:45–10:00</td><td><span class="tag no">못 감</span> Scott L Painter 구두발표 H51B-06 (공저: Phong Le) · 비행기 때문에<div class="wh">📍 West 3016</div></td></tr>
+<tr><td class="tm"><b>12:21</b></td><td>UA 1116 SFO → AUS 17:55<div class="wh">📍 SFO</div></td></tr>
+</table></div>
+<p class="small">금요일 아침은 빠듯하다. 08:50에 발표가 끝나고 12:21 비행기까지 3시간 31분이다.</p>
+</section>
+
+<section id="poster"><h2>포스터 발표 2개</h2>
+<div class="poster"><b>① 월 12/7 · 14:15–17:45 · 보드 1529</b> (H13J-1529)<br>H13J: Advances in Machine Learning for Earth Science: Observation, Modeling, and Applications II Poster<br>
+<i>Geometry-Aware Neural Operators for Transferable Storm Surge Prediction</i><br><span class="small">Abstract ID 2083000 · 인쇄 크기 44 × 31.1 inch (112 × 79 cm)</span></div>
+<div class="poster"><b>② 수 12/9 · 08:30–12:00 · 보드 1948</b> (B31L-1948)<br>B31L: Knowledge-Guided Machine Learning for Ecosystem and Earth Sciences I Poster<br>
+<i>HT-PTF: Landscape-Informed Operator Learning for Spatially Contiguous Mapping of Soil Water Retention Curves</i><br><span class="small">Abstract ID 2083443 · 인쇄 크기 36 × 36 inch (91 × 91 cm)</span></div>
+<p class="small">둘 다 Moscone <b>South</b> 건물 Poster Hall (Hall ABC). 보드 번호는 발표 번호의 뒤 네 자리다 (AGU26 프로그램, 2026-12-06 확인).</p>
+<div class="box"><b>포스터 규정 (AGU26)</b>
+<ul>
+<li>최대 크기 <b>44 × 44 inch</b> (약 112 × 112 cm)</li>
+<li>보드 한 면을 다른 발표자와 반씩 나눠 씀. 내 칸 밖으로 나가면 안 됨</li>
+</ul></div>
+</section>
+
+<section id="racketSec"><h2>테니스채 반납 (목 12/10 20:00 전)</h2>
+<div class="box" id="racket"><b>🎾 테니스채 대여 <span class="tag ok">빌림 · 목 12/10 반납</span></b>
 <div class="tw"><table>
 <tr><td>가게</td><td><b>Sports Basement Bryant St</b><br>1590 Bryant St, San Francisco, CA 94103 (Bryant &amp; 15th St, 옛 Hamm's 맥주 공장 건물)<br>전화 (415) 575-3001</td></tr>
 <tr><td>영업시간</td><td><b>토·일 10:00–19:00</b> · 월–금 <b>11:00</b>–20:00</td></tr>
 <tr><td>대여</td><td>Rental Tennis Racket · 요금제 "Weekend — 2-4 Days" · <b>$15.00</b> (배송 FREE, 가게에서 받기)</td></tr>
 <tr><td>날짜</td><td>Start <b>2026-12-06</b> → End <b>2026-12-11</b></td></tr>
 <tr><td>그립</td><td>4 3/8 (그립 사이즈 3)</td></tr>
-<tr><td>Rental Expiration</td><td>2026-12-06 → <b>12/6에 안 찾아가면 예약이 없어진다는 뜻으로 보임</b> (추정, 주문 화면에 설명 없음)</td></tr>
-<tr><td>가져갈 것</td><td>사진 있는 신분증 + 주문 확인 메일 (휴대폰 화면)</td></tr>
 </table></div>
 <div class="box" id="racketSecret"><b>주문 화면 (Package ID)</b><div id="lk2Box" style="margin:8px 0 4px">
 <button id="lk2B" type="button" style="font:inherit;font-weight:700;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer">🔒 테니스채 주문 화면 열기 (Package ID)</button>
@@ -131,64 +200,9 @@ document.getElementById("lk2G").onclick=go;P.addEventListener("keydown",function
 <li>대여 끝나는 날은 12/11(금)이지만, 금요일 비행기가 <b>12:21</b>이고 가게는 평일 <b>11:00</b>에 연다 → 금요일 아침엔 반납 못 함</li>
 <li>그래서 <b>목 12/10 세션 끝나고 20:00 전</b>에 Bryant St 가게에 반납 (Sports Basement 다른 지점에 반납해도 됨)</li>
 <li>반납일을 24시간 넘기면 하루 요금씩 더 붙는다고 안내돼 있음</li>
-<li>픽업 때 물어볼 것: "Can I return it on Thursday the 10th?" · 요금제 이름은 "2–4일"인데 날짜는 6일이라 추가 요금 없는지도 확인</li>
 </ul></div>
 </div>
-
-<div class="box"><b>호텔 → Sports Basement 가는 법</b>
-<div class="tw"><table>
-<tr><th>방법</th><th>어떻게</th><th>시간·돈 (대략)</th></tr>
-<tr><td><b>① Uber/Lyft</b> (추천)</td><td>호텔 앞에서 바로 타기. 목적지 "Sports Basement Bryant"</td><td>10–15분 · $15–20 (추정)</td></tr>
-<tr><td>② BART + 걷기</td><td>Powell St 역 → <b>16th St Mission</b> 역 (2정거장) → 16th St 따라 동쪽으로 걷다 Bryant St에서 왼쪽(북쪽) 한 블록</td><td>BART 약 5분 + 걷기 약 15분</td></tr>
-<tr><td>③ Muni 9 / 9R 버스</td><td>Market St (Powell 역 앞)에서 바깥쪽(outbound) 9번 → <b>Potrero Ave &amp; 16th St</b> 내림 → 서쪽으로 3블록, 북쪽으로 1블록</td><td>버스 약 15분 + 걷기 약 7분</td></tr>
-</table></div>
-<a href="https://www.google.com/maps/dir/?api=1&origin=345+Taylor+St+San+Francisco+CA&destination=Sports+Basement+1590+Bryant+St+San+Francisco+CA&travelmode=transit">지도: 대중교통 길찾기</a> · <a href="https://www.google.com/maps/dir/?api=1&origin=345+Taylor+St+San+Francisco+CA&destination=Sports+Basement+1590+Bryant+St+San+Francisco+CA&travelmode=driving">지도: 차로 가는 길</a>
-<p class="small">추천 이유: ①은 문 앞에서 문 앞까지라 첫날 피곤할 때 가장 편하고, 영수증이 앱에 남는다. ②는 싸지만 16th St Mission 역 광장 주변이 낮에도 어수선한 편이라 오래 머물지 않기. 걷기·버스 시간은 지도로 잰 대략값.</p>
-</div>
-
-<div class="box"><b>금문교 가는 법</b>
-<p style="margin:6px 0"><b>추천 코스: 바닷가 길로 걸어서 다리까지</b></p>
-<ol style="margin:0;padding-left:20px">
-<li>Sports Basement 근처에서 Uber/Lyft → <b>Crissy Field East Beach</b> (약 20–25분, $25–35 추정)</li>
-<li>바닷가 산책로(<b>Golden Gate Promenade</b>)를 따라 서쪽으로. 정면에 다리가 계속 보임 · 약 1.8 mile (2.9 km), 40–45분</li>
-<li>길 끝 무렵 <b>Warming Hut</b>(카페·기념품, 09:00–17:00)에서 따뜻한 음료</li>
-<li>언덕 위 <b>Golden Gate Bridge Welcome Center</b> (09:00–18:00) → <b>다리 동쪽 보도</b>로 걸어 들어가기. 남쪽 탑까지 갔다 오면 왕복 약 30분 (추정)</li>
-<li>해 지는 것 보기 (<b>16:52</b>) → Welcome Center 앞에서 Uber/Lyft로 호텔</li>
-</ol>
-<div class="tw"><table style="margin-top:8px">
-<tr><td>다리 보도 시간</td><td>겨울(11월 초–3월 초): <b>동쪽 보도만, 05:00–18:30</b>. 18:30에 문 닫음</td></tr>
-<tr><td>Uber 내리고 타는 곳</td><td>Welcome Center 앞. 주말 11:00–17:00에는 다리 주차장이 차량 통제되지만 택시·Uber 승하차는 됨 (교량 관리청 안내, 2026년 공지 기준)</td></tr>
-<tr><td>대중교통으로 가려면</td><td>Golden Gate Transit <b>101 · 130 · 150</b>번 (Salesforce Transit Center 또는 Mission St 북쪽 정류장, 7th &amp; Market) → 다리 남쪽 Toll Plaza · 또는 Muni <b>28</b>번 → "Golden Gate Bridge Tunnel/Merchant Road" 정류장 ($3)</td></tr>
-<tr><td>빨리 가고 싶으면</td><td>Crissy Field 건너뛰고 Uber로 Welcome Center 바로 (약 25–30분)</td></tr>
-</table></div>
-<p style="margin:6px 0 0"><a href="https://www.google.com/maps/dir/?api=1&origin=Sports+Basement+1590+Bryant+St+San+Francisco+CA&destination=Crissy+Field+East+Beach+San+Francisco&travelmode=driving">지도: 가게 → Crissy Field</a> · <a href="https://www.google.com/maps/dir/?api=1&origin=Crissy+Field+East+Beach+San+Francisco&destination=Golden+Gate+Bridge+Welcome+Center&travelmode=walking">지도: Crissy Field → 다리 (걷기)</a></p>
-<p class="small">다리 위는 바람이 세고 춥다 → 바람막이·얇은 패딩. 저녁에 GGT 버스로 돌아오면 Civic Center(7th &amp; Market) 쪽에 내리는데 그 주변은 피할 동네라 <b>돌아올 땐 Uber/Lyft</b>. Fort Point(다리 바로 밑 요새)는 금·토·일 10:00–17:00라는 안내가 있으나 최신 확인 못 함.</p>
-</div>
-
-<div class="box"><b>첫날 밥</b>
-<div class="tw"><table>
-<tr><th>때</th><th>어디</th><th>메모</th></tr>
-<tr><td><b>점심</b><br>가게 근처</td><td><b>Taqueria Los Coyotes</b> · 3036 16th St<br><b>Pancho Villa Taqueria</b> · 3071 16th St<br><b>Plato Nica at Las Tinajas</b> · 2886 16th St</td><td>SF 대표 음식인 <b>Mission식 부리토</b>(쌀·콩·고기를 큰 또띠아에 만 것). 셋 다 16th St, 가게에서 걸어서 10–15분. Las Tinajas는 점심만 하는 니카라과 집</td></tr>
-<tr><td><b>간식</b><br>다리 앞</td><td><b>Round House Café</b> (Equator Coffees, 다리 남쪽 광장)<br><b>Warming Hut</b> (Crissy Field 서쪽 끝)</td><td>커피·핫초코·수프·샌드위치. Round House 주말 08:00–18:00 (운영사 페이지), Warming Hut 09:00–17:00 (계절마다 바뀜)</td></tr>
-<tr><td><b>저녁</b><br>호텔 근처</td><td><b>Z &amp; Y</b> · 655 Jackson St (차이나타운)</td><td>미쉐린 <b>Bib Gourmand</b>(가성비 좋은 식당에 주는 표시) 쓰촨 요리, 많이 매움. 일요일 16:30–21:00, 화요일 휴무, 줄 섬. 호텔에서 Uber 약 10분 또는 걸어서 약 20분(Powell → Stockton St 쪽으로)</td></tr>
-<tr><td>피곤하면</td><td>Union Square 쪽 (호텔 <b>동쪽</b>)</td><td>호텔 서쪽·남쪽으로 밥 찾으러 나가지 않기 (위 "다니는 길" 참고)</td></tr>
-</table></div>
-<p class="small">식비 기준: 첫날은 GSA <b>$69</b>. 예: 점심 부리토 약 $18 + 간식 약 $8 + 저녁 약 $40 ≈ $66 (가격은 추정). 영수증은 사진으로. 영업시간은 검색 결과 기준이라 가기 전에 Google 지도로 한 번 확인.</p>
-</div>
-</section>
-
-<section id="poster"><h2>포스터 발표 2개</h2>
-<div class="poster"><b>① 월 12/7 · 14:15–17:45</b><br>H13J: Advances in Machine Learning for Earth Science II Poster<br>
-<i>Geometry-Aware Neural Operators for Transferable Storm Surge Prediction</i><br><span class="small">Abstract ID 2083000</span></div>
-<div class="poster"><b>② 수 12/9 · 08:30–12:00</b><br>B31L: Knowledge-Guided Machine Learning for Ecosystem and Earth Sciences I Poster<br>
-<i>HT-PTF: Landscape-Informed Operator Learning for Spatially Contiguous Mapping of Soil Water Retention Curves</i><br><span class="small">Abstract ID 2083443</span></div>
-<div class="box"><b>포스터 규정 (AGU26 새 규정)</b>
-<ul>
-<li>최대 크기 <b>44 × 44 inch</b> (약 112 × 112 cm, 정사각형)</li>
-<li>보드 한 면을 다른 발표자와 반씩 나눠 씀. 테이프로 칸을 나눔. 내 칸 밖으로 나가면 안 됨</li>
-<li>인쇄는 AGU 지정 업체 CCI 권장 (주문 사이트는 곧 열림)</li>
-<li>최종 abstract 번호 · 보드 위치는 <b>11월 중순 메일</b>로 옴</li>
-</ul></div>
+<p class="small">목요일 17:32에 West 3016호 발표가 끝나면 Moscone에서 Uber/Lyft로 가게(1590 Bryant St)로 간다.</p>
 </section>
 
 <section id="stay"><h2>호텔: Tilden Hotel <span class="tag ok">예약 완료</span></h2>
@@ -290,31 +304,13 @@ document.getElementById("lk1G").onclick=go;P.addEventListener("keydown",function
 
 <section id="todo"><h2>할 일</h2>
 <ul class="ck">
-<li>✅ 발표 일정 확인 (월 12/7, 수 12/9)</li>
-<li>✅ 예산 확인 (grant $1,000 + 지도교수님 $1,500)</li>
-<li>✅ Travel Authorization request 제출 (UTDirect)</li>
-<li>✅ 호텔 예약 (Tilden, Agoda)</li>
-<li>✅ 비행기 예약 (United UA 1668 / UA 1116, Basic Economy)</li>
-<li>✅ 예약에 MileagePlus 번호 들어감 확인 (가방 무료 조건)</li>
-<li>✅ 다른 숙소 다시 찾아봄 → 더 싼 안전한 곳 없어서 Tilden 유지 (11/10)</li>
-<li>⬜ UTDirect에서 Travel Authorization 승인됐는지 확인</li>
+<li>⬜ <b>월 12/7</b>: 배지 받기 → 점심 뒤 포스터 ① 붙이기 (보드 1529)</li>
+<li>⬜ <b>수 12/9</b>: 08:30 전에 포스터 ② 붙이기 (보드 1948)</li>
+<li>⬜ <b>목 12/10 20:00 전</b>: 테니스채 반납 (금요일 아침엔 가게가 11시에 열어 못 함)</li>
+<li>⬜ <b>금 12/11</b>: 08:00 전 체크아웃 · 프런트에서 folio(날짜별 요금 영수증) 받기</li>
+<li>⬜ 출장 중 영수증 전부 사진으로 저장 (Uber · BART · 식사)</li>
 <li>⬜ United 영수증 메일(itinerary + receipt) 저장 → 정산용</li>
 <li>⬜ 지도교수님께: 교통비 포함 약 $125 초과 말씀드리기</li>
-<li>✅ AGU Housing 확인: $1,210.78보다 싼 곳 없음 → Tilden 확정 (11/10)</li>
-<li>⬜ 11월 중순 메일: 보드 번호 확인</li>
-<li>✅ 호텔 따로 받는 수수료 확인: resort fee 없음, 보증금 $100만 (돌려받음)</li>
-<li>✅ Agoda "Cancellation Options"에서 무료 취소 마감 확인</li>
-<li>⬜ 체크인 때 쓸 카드의 이름이 예약자 이름과 같은지 확인</li>
-<li>⬜ 포스터 2장 만들기 · <b>종이로 인쇄</b> (44 × 44 inch 이내) · 11/30까지</li>
-<li>⬜ <b>단단한 플라스틱 포스터 통</b> 사기 (2장 같이 말아 넣고 기내에 들고 타기)</li>
-<li>✅ 테니스채는 SF에서 빌리기로 함 (Sports Basement, $15) → 캐리어에 안 넣어도 됨 · 노트북은 백팩</li>
-<li>⬜ 12/3: 호텔 $1,210.78 카드 결제됨 (자동)</li>
-<li>⬜ 12/5 전: 일정 바뀌면 호텔 무료 취소 가능</li>
-<li>⬜ <b>토 12/5 08:45 이후</b>: United 앱으로 온라인 체크인 (출발 24시간 전부터)</li>
-<li>⬜ 일 12/6 새벽: 집 → AUS 공항, 07:15쯤 도착 (08:45 출발)</li>
-<li>⬜ <b>일 12/6</b>: Sports Basement Bryant St에서 테니스채 픽업 (일 10:00–19:00) · 신분증 + 주문 메일</li>
-<li>⬜ <b>목 12/10 20:00 전</b>: 테니스채 반납 (금요일 아침엔 가게가 11시에 열어 못 함)</li>
-<li>⬜ 출장 중 영수증 전부 사진으로 저장 · 체크아웃 때 folio 받기</li>
 <li>⬜ 다녀와서 reimbursement 제출</li>
 </ul>
 </section>
@@ -324,8 +320,8 @@ document.getElementById("lk1G").onclick=go;P.addEventListener("keydown",function
 (function(){var t=new Date(),d=new Date(2026,11,6),e=new Date(2026,11,11);t.setHours(0,0,0,0);
 var n=Math.round((d-t)/864e5),el=document.getElementById("ddTxt");
 if(n>0)el.innerHTML="출발까지 <b>D-"+n+"</b> · 일 12/6 Austin → San Francisco";
-else if(t<=e){var k=Math.round((t-d)/864e5)+1,L=["","일: 도착 · 테니스채 픽업 · 금문교 (해 16:52)","월: 테니스 · 점심 약속 · 포스터 ① 14:15","화: 세션","수: 포스터 ② 08:30","목: 세션 · 20시 전 테니스채 반납","금: 체크아웃 11:00 → 귀국"];
+else if(t<=e){var k=Math.round((t-d)/864e5)+1,L=["","일: 도착 · 테니스채 픽업 · 금문교","월: 07:30 테니스 · 12:00 점심 · 포스터 ① 14:15 (보드 1529)","화: 14:15 Dan Lu 발표 (West 3018) · 오후 보드 2721","수: 포스터 ② 08:30 (보드 1948) · 16:45 Gori 발표","목: 17:22 Taeho 발표 (West 3016) · 20시 전 테니스채 반납","금: 08:40 Ziyi 발표 (West 2007) · 12:21 귀국"];
 el.innerHTML="<b>출장 "+k+"일째</b> · "+(L[k]||"");}
 else el.innerHTML="<b>출장 끝</b> · reimbursement 제출하기";})();
 </script>
-<button id="tmB" aria-label="여행 목록 열기">☰</button><div id="tmO"><div id="tmP"><button id="tmX" aria-label="닫기">×</button><h3>여행 목록</h3><p class="s">최신이 위, 지난 여행이 아래</p><a href="../2026-12-austin/"><b>오스틴 · 지애님과 할 것·먹을 것</b><span>2026.12.17–12.30 · 12/21 Spurs · 할 것 6 · 먹을 것 7</span></a><a href="../korea-shopping/"><b>물건 사주세요 (한국)</b><span>지애 체크리스트 · 8가지</span></a><a href="../2026-12-agu26/" class=cur><b>AGU26 출장 · San Francisco</b><span>2026.12.06–12.11 · 포스터 2개 · 첫날 금문교 · 지금 보는 중</span></a><a href="../2026-12-breeze/"><b>12월 크루즈 · Carnival Breeze 5박</b><span>2026.12.23–12.28 · 확정한 계획</span></a><a href="../2026-12-cruise/"><b>12월 크루즈 · 배 고르기 (4·5박 비교)</b><span>지금까지 조사한 비교</span></a><a href="../2026-10-yellowstone/"><b>옐로스톤 2박 3일</b><span>2026.10.03–10.05</span></a></div></div><script>(function(){var o=document.getElementById("tmO");document.getElementById("tmB").onclick=function(){o.classList.add("on")};document.getElementById("tmX").onclick=function(){o.classList.remove("on")};o.onclick=function(e){if(e.target===o)o.classList.remove("on")};document.addEventListener("keydown",function(e){if(e.key==="Escape")o.classList.remove("on")})})();</script></body></html>
+<button id="tmB" aria-label="여행 목록 열기">☰</button><div id="tmO"><div id="tmP"><button id="tmX" aria-label="닫기">×</button><h3>여행 목록</h3><p class="s">최신이 위, 지난 여행이 아래</p><a href="../2026-12-austin/"><b>오스틴 · 지애님과 할 것·먹을 것</b><span>2026.12.17–12.30 · 12/21 Spurs · 할 것 6 · 먹을 것 7</span></a><a href="../korea-shopping/"><b>물건 사주세요 (한국)</b><span>지애 체크리스트 · 8가지</span></a><a href="../2026-12-agu26/" class=cur><b>AGU26 출장 · San Francisco</b><span>2026.12.06–12.11 · 포스터 2개 · 날짜별 시간표 · 지금 보는 중</span></a><a href="../2026-12-breeze/"><b>12월 크루즈 · Carnival Breeze 5박</b><span>2026.12.23–12.28 · 확정한 계획</span></a><a href="../2026-12-cruise/"><b>12월 크루즈 · 배 고르기 (4·5박 비교)</b><span>지금까지 조사한 비교</span></a><a href="../2026-10-yellowstone/"><b>옐로스톤 2박 3일</b><span>2026.10.03–10.05</span></a></div></div><script>(function(){var o=document.getElementById("tmO");document.getElementById("tmB").onclick=function(){o.classList.add("on")};document.getElementById("tmX").onclick=function(){o.classList.remove("on")};o.onclick=function(e){if(e.target===o)o.classList.remove("on")};document.addEventListener("keydown",function(e){if(e.key==="Escape")o.classList.remove("on")})})();</script></body></html>
